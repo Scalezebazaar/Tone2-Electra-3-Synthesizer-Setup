@@ -1,0 +1,21 @@
+{
+  "repo": "tone2-electra-3-synthesizer-setup",
+  "product": "Tone2 Electra 3 Synthesizer",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "tone2-electra-3-synthesizer",
+    "tone2-electra-3-synthesizer-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Tone2 Electra 3 Synthesizer Setup"
+}
